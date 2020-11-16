@@ -1,30 +1,35 @@
-### Wat is een frontend framework?
-Een frontend framework is een soort basis structuur van hoe je code gaat werken. Meestal is het onderverdeeld in componenten en zorgt het framework voor het bijhouden van de 'status' (state) van de app.
-
-A front-end framework is a scaffold for building your front end. It usually includes some way to structure your files (for example, via components or a CSS preprocessor), make AJAX requests, style your components, and associate data with DOM elements.
+## Wat is een frontend framework?
+>Een frontend framework is een soort basis structuur van hoe je code gaat werken. Meestal is het onderverdeeld in componenten en zorgt het framework voor het bijhouden van de 'status' (state) van de app. Ook zorgt een framework ervoor dat een app/website dynamisch is. Tevens kun je je bestandenstructuur veel beter onderverdelen en dat zorgt voor overzichtelijkheid van je project.
 
 
-#### Welke frameworks zijn er ?
+### Welke frameworks zijn er ?
 Er zijn er een heleboel, maar dit vak biedt 3 frameworks aan, namelijk:
 
 ### [Vue.js](https://vuejs.org/)
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Vue.js_Logo_2.svg/1184px-Vue.js_Logo_2.svg.png" width=100px />
 
+
 ✅  : Goed voor beginners.   
-❌  :
+✅  : Goed voor beginners.   
+✅  : Goed voor beginners.   
+❌  : Niet goed voor beginners.  
+❌  : Niet goed voor beginners.  
+❌  : Niet goed voor beginners.  
 
 ### [React.js](https://reactjs.org/) 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/React.svg/1200px-React.svg.png" width=100px />
 
 ✅  : Goed voor beginners.   
-❌  :
+❌  : Niet goed voor beginners.  
+❌  : Niet goed voor beginners.  
 
 
 ### [Svelte](https://svelte.dev/)
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Svelte_Logo.svg/1200px-Svelte_Logo.svg.png" width=100px />
 
-✅  : Goed voor beginners.   
-❌  :
+✅  : Goed voor gevorderden.   
+✅  : Het is veel meer uitgebreid en je kan dus meer dingen doen.   
+❌  : 
 
 
 #### Welke ga ik kiezen en waarom?
