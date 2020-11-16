@@ -1,5 +1,5 @@
 ## Frontend Applications 
-- [Intro](https://github.com/ralfz123/frontend-applications/wiki)
+[Intro](https://github.com/ralfz123/frontend-applications/wiki)
 
 ### Frontend Frameworks
 - [Gekozen Framework](https://github.com/ralfz123/frontend-applications/wiki/Frontend-Frameworks)
