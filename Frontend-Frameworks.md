@@ -7,29 +7,26 @@ Er zijn er een heleboel, maar dit vak biedt 3 frameworks aan, namelijk:
 
 ### [Vue.js](https://vuejs.org/)
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Vue.js_Logo_2.svg/1184px-Vue.js_Logo_2.svg.png" width=100px />
+  
+Dit framework is als een mooi instapmodel voor beginnende frontend developers. Het is altijd al een strijd tussen Vue.js en React.js, maar dat zit in de kleine verschillen. Het is maar net wat je gewend bent en wat je jezelf wilt aanleren.
 
-
-✅  : Goed voor beginners.   
-✅  : Goed voor beginners.   
-✅  : Goed voor beginners.   
-❌  : Niet goed voor beginners.  
-❌  : Niet goed voor beginners.  
-❌  : Niet goed voor beginners.  
+- [x] Goed voor beginners.   
 
 ### [React.js](https://reactjs.org/) 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/React.svg/1200px-React.svg.png" width=100px />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/React.svg/1200px-React.svg.png" width=100px />  
 
-✅  : Goed voor beginners.   
-❌  : Niet goed voor beginners.  
-❌  : Niet goed voor beginners.  
+Dit framework is als een mooi instapmodel voor beginnende frontend developers. Het is altijd al een strijd tussen Vue.js en React.js, maar dat zit in de kleine verschillen. Het is maar net wat je gewend bent en wat je jezelf wilt aanleren.
 
+- [x] Goed voor beginners.   
+- [x] Ben ik persoonlijk al mee bekend
 
 ### [Svelte](https://svelte.dev/)
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Svelte_Logo.svg/1200px-Svelte_Logo.svg.png" width=100px />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Svelte_Logo.svg/1200px-Svelte_Logo.svg.png" width=100px />  
 
-✅  : Goed voor gevorderden.   
-✅  : Het is veel meer uitgebreid en je kan dus meer dingen doen.   
-❌  : 
+
+- [x] Goed voor gevorderden.   
+- [x] Het is veel meer uitgebreid en je kan dus meer dingen doen.   
+- [x] Werkt via DOM, niet virtual DOM (zoals bij React en Vue)
 
 
 ### Welke ga ik kiezen en waarom?
