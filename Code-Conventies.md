@@ -18,9 +18,12 @@ npm install --save-dev eslint
 ```
 
 ## nodemon
-Deze package is een devdepencie
+Deze package is een devDependencie die zorgt voor het automatisch reloaden van de applicatie in de broswer. Op het moment dat je een aanpassing maakt in je applicatie en hem opslaat, wordt de applicatie automatisch gerefresht. Dat is handig voor de developer, anders moet hij telkens naar de browser gaan om zelf handmatig te refreshen en dat kost tijd. En 🕒  = 💰 .
+
 
 ###### Installeer command
 ```
 npm install --save-dev nodemon
 ```
+
+## styled components?
