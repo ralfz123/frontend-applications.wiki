@@ -1,0 +1,26 @@
+# Packages e.d.
+Packages, of libraries, zijn tools om je app en/of development proces beter te laten verlopen. Op het moment dat je deze packages installeert (via [NPM](https://www.npmjs.com/)), komen ze in de `package.json` van je project te staan. Ze komen dan in de lijst van `dependencies` of `devDependencies` te staan. `dependencies` is de lijst van de packages die voor de **applicatie** zijn en de `devDependencies` zijn de packages die voor het **development proces** zijn. Hieronder een voorbeeld van hoe zo'n package.json eruit ziet met zijn packages.
+
+###### Voorbeeld package.json met (dev)dependencies
+<img src="https://miro.medium.com/max/719/1*jmc7vMUjN_vIO2zq7S-YVw.png" alt="" width=600px>
+
+_[Bron afbeelding](https://medium.com/javascript-in-plain-english/the-basics-of-package-json-e8c85df55611)_
+
+
+Het installeren van dependencies gaat bij devDependencies even iets anders dan bij normale dependencies. Je moet er dan namelijk `--save-dev` achterzetten, omdat je wil dat deze package in de **dev**Dependencies ge-**save**t wordt.
+
+## ESlint
+Dit is een devdependencie (tool om het developen makkelijker te maken) om ervoor te zorgen dat je code overzichtelijk èn consistent blijft.
+
+###### Installeer command
+```
+npm install --save-dev eslint
+```
+
+## nodemon
+Deze package is een devdepencie
+
+###### Installeer command
+```
+npm install --save-dev nodemon
+```
