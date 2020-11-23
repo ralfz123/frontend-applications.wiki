@@ -5,7 +5,7 @@
 - [Gekozen Framework](https://github.com/ralfz123/frontend-applications/wiki/Frontend-Frameworks)
 - [Code conventies](https://github.com/ralfz123/frontend-applications/wiki/Code-Conventies)
 
-# React
+## React
 - [Basics]()
 - [Hooks vs Classes]()
 
