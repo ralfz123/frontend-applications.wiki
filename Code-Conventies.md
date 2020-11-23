@@ -27,3 +27,10 @@ npm install --save-dev nodemon
 ```
 
 ## styled components?
+
+# Code consistency
+## Components
+Op het moment dat ik een introductie wil laten zien op de website, maak ik dit aan in een losse component bestand. Ik doe dit, omdat ik de introductie maar een keer laat zien op de website. Daarom zie ik geen reden om dit dynamisch te maken. Echter is de manier hoe ik het nu doe alleen maar super clean.
+
+### Informatie bij datavisualisatie
+Dit component laadt automatisch in wanneer de datavisualisatie ook inlaadt. Dit wordt dus een dynamische component.
