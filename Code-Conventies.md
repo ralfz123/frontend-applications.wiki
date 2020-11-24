@@ -60,7 +60,6 @@ function Dataviz({ node }) {
 	});
 
 	return (
-		// <div className='layout-block'></div>
 		<>
 			<g className='parent' ref={parent}></g>
 			<Button value='Overdag' />
