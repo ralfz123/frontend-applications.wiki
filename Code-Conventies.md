@@ -26,7 +26,11 @@ Deze package is een devDependencie die zorgt voor het automatisch reloaden van d
 npm install --save-dev nodemon
 ```
 
-## styled components?
+## styled components
+Deze package heb ik geïnstalleerd, omdat ik het een erg fijne tool vind om mijn componenten ermee te stylen. De styling bevindt zich binnen in het component zelf, dus je hebt gelijk alles bij elkaar. De toepassing van deze package kan je [hier](###Styling) zien.
+```
+npm install --save styled-components
+```
 
 # Code consistency
 
@@ -69,4 +73,37 @@ function Dataviz({ node }) {
 
 ...code that creates the dataviz...
 }
+```
+
+### Styling
+De input-elementen, die in losse componenten zitten, style ik door middel van `styled-components`. Dit gaat op een overzichtelijke manier. De code ziet er als volgt uit:
+```javascript
+import React from 'react';
+import styled from 'styled-components';
+
+const StyledInput = styled.input`
+    cursor: pointer;
+`
+
+const StyledLabel = styled.label`
+    cursor: pointer;
+    font-size: 1rem;
+
+    :hover {
+        text-decoration: underline;
+	cursor: pointer;
+        color: rgb(53, 80, 50);
+    }
+`
+
+function Button({value}) {
+	return (
+		<>
+		   <StyledInput type='radio' value={value} />
+                   <StyledLabel htmlFor={value}>{value}</StyledLabel>
+		</>
+	);
+}
+
+export default Button;
 ```
