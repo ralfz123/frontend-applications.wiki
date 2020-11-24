@@ -37,4 +37,4 @@ Ik kies hiervoor, omdat ik door privé omstandigheden echt achterloop met FP en 
 - https://medium.com/@Elijah_Meeks/interactive-applications-with-react-d3-f76f7b3ebc71
 
 ### Discussie
-Met alle studenten van de Tech Track is er een discussie ochtend georganiseerd over welk framework het beste is. De argumenten vanuit mijn kant zijn [hier]() te bekijken.
+Met alle studenten van de Tech Track is er een discussie ochtend georganiseerd over welk framework het beste is. De argumenten vanuit mijn kant zijn [hier](https://github.com/ralfz123/frontend-applications/wiki/Framework-discussie) te bekijken.
