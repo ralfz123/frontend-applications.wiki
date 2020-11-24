@@ -29,8 +29,45 @@ npm install --save-dev nodemon
 ## styled components?
 
 # Code consistency
+
 ## Components
 Op het moment dat ik een introductie wil laten zien op de website, maak ik dit aan in een losse component bestand. Ik doe dit, omdat ik de introductie maar een keer laat zien op de website. Daarom zie ik geen reden om dit dynamisch te maken. Echter is de manier hoe ik het nu doe alleen maar super clean.
 
 ### Informatie bij datavisualisatie
 Dit component laadt automatisch in wanneer de datavisualisatie ook inlaadt. Dit wordt dus een dynamische component.
+
+### Button component
+Ik vind het niet netjes om zomaar een html element (van een formulier) in een component van een deel van de site te zetten. Dus zo:
+```javascript
+<input value='dag' />
+```
+
+Daarom vind ik het veel netter om losse elementen zoals buttons, inputs en labels in een aparte component te zetten en dat component inladen in het desbetreffende component waar je hem wil gaan gebruiken.
+
+Hier maak ik de button in een los component:
+```javascript
+Button.jsx code
+```
+
+
+Hier zet ik de gemaakte Button in een ander component:
+```javascript
+function Dataviz({ node }) {
+	const parent = useRef(node);
+	console.log(parent);
+	useEffect(() => {
+		createMapPlot();
+	});
+
+	return (
+		// <div className='layout-block'></div>
+		<>
+			<g className='parent' ref={parent}></g>
+			<Button value='Overdag' />
+			<Button value='nacht' />
+		</>
+	);
+
+...code that creates the dataviz...
+}
+```
