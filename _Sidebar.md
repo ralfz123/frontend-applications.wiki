@@ -11,7 +11,7 @@
 - [Hooks vs Classes]()
 
 ### D3 📈 
-- [Implementatie D3](https://github.com/ralfz123/frontend-applications/wiki/D3-implementatie-in-framework)
+- [Integratie D3](https://github.com/ralfz123/frontend-applications/wiki/D3-Integratie-in-framework)
 
 ### Proces  👨‍💻 
 - [Evaluatie](https://github.com/ralfz123/frontend-applications/wiki/Evaluatie)
