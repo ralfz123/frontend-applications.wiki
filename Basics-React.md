@@ -7,7 +7,7 @@ JSX zal best wel even wennen zijn voor een beginner van React als je van een and
 ## Components
 
 ## Hooks vs. Classes
-Hooks is een nieuwere, nettere en overzichtelijkere manier van het schrijven van classes en state. Binnen React heb je dus vrij de keuze te maken tussen 2 mogelijkheden: Hooks of Classes. Omdat ik al enige ervaring had met Classes, wilde ik nu Hooks leren. 
+Hooks is een nieuwere, nettere en overzichtelijkere manier van het schrijven van classes en state. Binnen React heb je dus vrij de keuze te maken tussen 2 mogelijkheden: Hooks of Classes. Omdat ik al enige ervaring had met Classes, wilde ik nu Hooks leren. Hooks noem je ook wel _Functional Components_ en Classes noem je _Class Components_.
 
 Hooks lost een aantal problemen op die Classes had, namelijk:
 - Side Effects: niet-gerelateerde logica in lifecycle methods kan zich herhalen en dat kan voor onnodige bijwerkingen zorgen.
@@ -16,13 +16,16 @@ Hooks lost een aantal problemen op die Classes had, namelijk:
 
 - Optimization: Classes zijn logischerwijs niet optimaal voor compilers.
 
-Verschil Hooks vs Classes in een simpel voorbeeld uitgelegd.
-Hooks:
+Verschil Hooks vs Classes in een simpel voorbeeld uitgelegd.  
+
+**Hooks**:  
+Hier zie je dat bij functional functions de state wordt bijgehouden in een function. Daarin wordt een variabele aangemaakt op deze manier `const [count, setCount] = useState(0)`. Hierin is `count` de huidige state en `setCount` is de 'update-functie'. `useState(0)` is de begin (standaard) waarde van deze state, namelijk '0'.
+Vervolgens wordt hij in de `return()` geüpdatet met `onClick={() => setCount(count + 1)}`. Dit resultaat kan je dan terugzien in de `You clicked {count} times`.
+
 ```javascript
 import React, { useState } from 'react';
 
 function Example() {
-  // Declare a new state variable, which we'll call "count"
   const [count, setCount] = useState(0);
 
   return (
@@ -36,7 +39,10 @@ function Example() {
 }
 ```
 
-Classes:
+
+**Classes**:
+Hier zie je dat bij Class functions de state wordt bijgehouden in een `constructor()`. Ze houden dat als huidige state bij als `this.state = { count: 0 }`. Vervolgens wordt hij in de `render()` geüpdatet met `onClick={() => this.setState({ count: this.state.count + 1 })}`. Dit resultaat kan je dan terugzien in de `You clicked {this.state.count} times`.
+
 ```javascript
 class Example extends React.Component {
   constructor(props) {
