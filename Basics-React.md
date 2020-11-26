@@ -4,6 +4,7 @@ Er bestaan heel veel verschillende onderwerpen binnen React. Ondanks dat ik wel 
 Om React te installeren en de boilerplate van hun te gebruiken, gebruik dan de command `` om deze hele omgeving in 1 keer te installeren. React regelt heel deze omgeving voor je met alle benodigde mappen en bestanden om aan het werk te gaan. Dat ziet er dan zo uit:
 
 <img src="" width=500px/>
+
 ```
 my-app
 ├── README.md
