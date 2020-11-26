@@ -32,7 +32,32 @@ Wanneer je project af is, kun je het command `npm run build` runnen. React zorgt
 **J**ava**S**cript**X**ML.   
 JSX zal best wel even wennen zijn voor een beginner van React als je van een ander framework komt. Via JSX kan je HTML elementen schrijven in React. JSX maakt dit gemakkelijk mogelijk. Onder water wordt dit via de Virtual DOM van React gedaan.
 
-[...] Voorbeeld van jsx code & file
+###### Voorbeeld van jsx code
+```javascript
+const element = <h1>Hello, world!</h1>;
+
+```
+
+Ook kunnen je bestandsnamen eindigen op de extensie `.jsx`. Wanneer moet je dit doen? Op het moment dat je HTML code ( `<div>`, `<p>`) in je bestand gaat zetten. Dan moet je in plaats van `.js` dus `.jsx` neerzetten. 
+
+❌  Voorbeeld hoe het **niet** moet:  
+
+```javascript
+// filename: Button.js
+function FilterButton() {
+  return <div />;
+}
+```
+
+✅ Voorbeeld hoe het **wel** moet:  
+
+```javascript
+// filename: Button.jsx
+function FilterButton() {
+  return <div />;
+}
+```
+
 
 
 ## Components
