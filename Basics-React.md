@@ -32,7 +32,7 @@ export default MyComponent;
 ```
 
 Class components heeft lifecycle methods, namelijk:
-- `componentDidMount()`
+- `componentDidMount()` - Waneer de component klaar is voor gebruik. Dit is een goed punt om API calls te maken als je nog externe data nodig hebt.
 - `componentWillMount()`
 - `componentWillUnmount()`
 - `componentDidUpdate()`
