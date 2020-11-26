@@ -34,7 +34,7 @@ JSX zal best wel even wennen zijn voor een beginner van React als je van een and
 
 ###### Voorbeeld van jsx code
 ```javascript
-const element = <h1>Hello, world!</h1>;
+const message = <h1>Hello, Dataviz!</h1>;
 
 ```
 
