@@ -46,11 +46,42 @@ Ik vind het niet netjes om zomaar een html element (van een formulier) in een co
 <input value='dag' />
 ```
 
-Daarom vind ik het veel netter om losse elementen zoals buttons, inputs en labels in een aparte component te zetten en dat component inladen in het desbetreffende component waar je hem wil gaan gebruiken.
+Daarom vind ik het veel netter om losse elementen zoals buttons, inputs en labels in een aparte component te maken en dat component inladen in het desbetreffende component waar je hem wil gaan gebruiken.
 
 Hier maak ik de button in een los component:
 ```javascript
-Button.jsx code
+import React from 'react';
+import styled from 'styled-components';
+
+// Styling - input
+const StyledInput = styled.input`
+	cursor: pointer;
+`;
+
+// Styling - label
+const StyledLabel = styled.label`
+	cursor: pointer;
+	font-size: 1rem;
+
+    /* Hover - label */
+	:hover {
+		text-decoration: underline;
+		cursor: pointer;
+		color: rgb(53, 80, 50);
+	}
+`;
+
+// Create the Buttons
+function FilterButton({ value }) {
+	return (
+		<>
+			<StyledInput type='radio' id={value} name={value} value={value} />
+			<StyledLabel for={value}>{value}</StyledLabel>
+		</>
+	);
+}
+
+export default FilterButton;
 ```
 
 
@@ -66,8 +97,8 @@ function Dataviz({ node }) {
 	return (
 		<>
 			<g className='parent' ref={parent}></g>
-			<Button value='Overdag' />
-			<Button value='nacht' />
+			<FilterButton value='Overdag' />
+			<FilterButton value="'s Avonds" />
 		</>
 	);
 
