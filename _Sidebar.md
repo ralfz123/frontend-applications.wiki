@@ -14,7 +14,7 @@
 
 ### Proces  👨‍💻 
 - [Moeilijkheden](https://github.com/ralfz123/frontend-applications/wiki/Moeilijkheden)
-- [Wat heb ik geleerd?](https://github.com/ralfz123/frontend-applications/wiki/Geleerd)
+- [Wat heb ik geleerd?](https://github.com/ralfz123/frontend-applications/wiki/Wat-heb-ik-geleerd?)
 
 <!-- ## Functional Programming  -->
 <!-- ## Frontend data -->
