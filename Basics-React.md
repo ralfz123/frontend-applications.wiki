@@ -18,7 +18,7 @@ Hooks lost een aantal problemen op die Classes had, namelijk:
 
 Verschil Hooks vs Classes in een simpel voorbeeld uitgelegd.  
 
-**Hooks**:  
+### Hooks  
 Hier zie je dat bij functional functions de state wordt bijgehouden in een function. Daarin wordt een variabele aangemaakt op deze manier `const [count, setCount] = useState(0)`. Hierin is `count` de huidige state en `setCount` is de 'update-functie'. `useState(0)` is de begin (standaard) waarde van deze state, namelijk '0'.
 Vervolgens wordt hij in de `return()` geüpdatet met `onClick={() => setCount(count + 1)}`. Dit resultaat kan je dan terugzien in de `You clicked {count} times`.
 
@@ -40,7 +40,7 @@ function Example() {
 ```
 
 
-**Classes**:
+### Classes
 Hier zie je dat bij Class functions de state wordt bijgehouden in een `constructor()`. Ze houden dat als huidige state bij als `this.state = { count: 0 }`. Vervolgens wordt hij in de `render()` geüpdatet met `onClick={() => this.setState({ count: this.state.count + 1 })}`. Dit resultaat kan je dan terugzien in de `You clicked {this.state.count} times`.
 
 ```javascript
