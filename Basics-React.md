@@ -69,10 +69,60 @@ class Example extends React.Component {
 ## State
 Simpel gezegd, is state een object dat alle key-value paren bevatten. State bepaalt hoe je componenten renderen en zich gedragen. Zo laat state toe dat je componenten dynamisch en interactief kunnen zijn.
 
+In de voorbeelden van [Hooks](#hooks) en [Classes](#classes) demonstreer ik hoe React om kan gaan met state.
 
-State moet niet verward worden met props. State managet hetgeen binnenin de component en `props` is hetgeen wat wordt meegeleverd naar het component.
+State moet niet verward worden met `props`. State managet hetgeen binnenin de component en `props` is hetgeen wat wordt meegeleverd naar het component.
 
 ## `props`
+`props` of properties is een concept dat wordt gebruikt om data door te passen tussen React componenten. Op deze manier kan je applicatie erg dynamisch worden. Het is ongeveer te vergelijken met de parameters die je meegeeft in een `function(para1, para2)`. 
+
+Een voorbeeld uit mijn eigen applicatie die `props` uitlegt:  
+- Dit is code uit het Button.jsx component. 
+Hierin zijn `StyledInput` en `StyledLabel` elementen die in `function FilterButton` zitten. Deze functie heeft als prop `value`. Door in [Dataviz.jsx](#dataviz.jsx) dit component aan te roepen en als `prop` een value mee te geven, wordt dit gerenderd op de pagina.
+###### Button.jsx
+```javascript
+const StyledInput = styled.input`
+	cursor: pointer;
+`;
+
+// Styling - label
+const StyledLabel = styled.label`
+	cursor: pointer;
+	font-size: 1rem;
+
+    /* Hover - label */
+	:hover {
+		text-decoration: underline;
+		cursor: pointer;
+		color: rgb(53, 80, 50);
+	}
+`;
+
+function FilterButton({ value }) {
+	return (
+		<>
+		   <StyledInput type='radio' id={value} name={value} value={value} />
+		   <StyledLabel for={value}>{value}</StyledLabel>
+		</>
+	);
+}
+```
+
+###### Dataviz.jsx
+
+```javascript
+return (
+		<>
+			<g className='parent' ref={parent}></g>
+			<div className='layout-block'>
+			<h3>Moment van de dag</h3>
+				<FilterButton value='Overdag' />
+				<FilterButton value="'s Avonds" />
+			</div>
+                </>
+```
+
+
 
 ***
 ## Bronnen:
