@@ -32,10 +32,20 @@ export default MyComponent;
 ```
 
 Class components heeft lifecycle methods, namelijk:
-- `componentDidMount()` - Waneer de component klaar is voor gebruik. Dit is een goed punt om API calls te maken als je nog externe data nodig hebt.
+- `componentDidMount()` - Dit moet je gebruiken wanneer de component klaar is voor gebruik. Dit is een goed punt om API calls te maken als je nog externe data nodig hebt.
 - `componentWillMount()`
-- `componentWillUnmount()`
-- `componentDidUpdate()`
+- `componentWillUnmount()` - Dit moet je gebruiken net voordat het component ge-unmount en verwijderd is. Je kan hier **niet** de state van het component aanpassen.
+- `componentDidUpdate()` -  Dit moet je gebruiken zo snel mogelijk wanneer het wordt geüpdated. Het meest voorkomende scenario is het updaten van de DOM als reactie op prop- of state-wijzigingen. 
+
+Voorbeeld:  
+```javascript
+componentDidUpdate(prevProps) {
+ //Typical usage, don't forget to compare the props
+ if (this.props.userName !== prevProps.userName) {
+   this.fetchData(this.props.userName);
+ }
+}
+```
 
 ### Functional Components
 Functional Components hebben een structuur zoals dit:
@@ -178,3 +188,4 @@ return (
 ## Bronnen:
 - React artikel over Hooks en Classes, [_Medium.com_](https://medium.com/better-programming/react-hooks-vs-classes-add2676a32f2)
 - React Docs, [_Reactjs.org_](https://reactjs.org/docs/getting-started.html)
+- Lifecycle methods, [programmingwithmosh.com](https://programmingwithmosh.com/javascript/react-lifecycle-methods/#:~:text=You%20can%20think%20of%20React,birth%2C%20growth%2C%20and%20death.)
