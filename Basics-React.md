@@ -77,8 +77,8 @@ State moet niet verward worden met `props`. State managet hetgeen binnenin de co
 `props` of properties is een concept dat wordt gebruikt om data door te passen tussen React componenten. Op deze manier kan je applicatie erg dynamisch worden. Het is ongeveer te vergelijken met de parameters die je meegeeft in een `function(para1, para2)`. 
 
 Een voorbeeld uit mijn eigen applicatie die `props` uitlegt:  
-- Dit is code uit het Button.jsx component. 
-Hierin zijn `StyledInput` en `StyledLabel` elementen die in `function FilterButton` zitten. Deze functie heeft als prop `value`. Door in [Dataviz.jsx](#dataviz.jsx) dit component aan te roepen en als `prop` een value mee te geven, wordt dit gerenderd op de pagina.
+Dit is code uit het Button.jsx component. 
+Hierin zijn `StyledInput` en `StyledLabel` elementen die in `function FilterButton` zitten. Deze functie heeft als prop `value`. Door in [Dataviz.jsx](#datavizjsx) dit component aan te roepen en als `prop` een value mee te geven, wordt dit gerenderd op de pagina.
 ###### Button.jsx
 ```javascript
 const StyledInput = styled.input`
