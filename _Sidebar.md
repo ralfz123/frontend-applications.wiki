@@ -13,7 +13,8 @@
 - [Integratie D3](https://github.com/ralfz123/frontend-applications/wiki/D3-Integratie-in-framework)
 
 ### Proces  👨‍💻 
-- [Evaluatie](https://github.com/ralfz123/frontend-applications/wiki/Evaluatie)
+- [Moeilijkheden](https://github.com/ralfz123/frontend-applications/wiki/Moeilijkheden)
+- [Wat heb ik geleerd?](https://github.com/ralfz123/frontend-applications/wiki/Geleerd)
 
 <!-- ## Functional Programming  -->
 <!-- ## Frontend data -->
