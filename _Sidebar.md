@@ -7,8 +7,7 @@
 
 ### React 🔥 
 - [Code conventies](https://github.com/ralfz123/frontend-applications/wiki/Code-Conventies)
-- [Basics]()
-- [Hooks vs Classes]()
+- [Basics](https://github.com/ralfz123/frontend-applications/wiki/Basics-React)
 
 ### D3 📈 
 - [Integratie D3](https://github.com/ralfz123/frontend-applications/wiki/D3-Integratie-in-framework)
