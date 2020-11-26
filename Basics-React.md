@@ -16,7 +16,45 @@ Er zijn twee soorten components binnen React:
 - [Functional Components](#Functional-Components) - _gebruik je meestal bij Hooks_
 
 ### Class Components
+Class Components hebben een structuur zoals dit:
+```javascript
+import React, { Component } from 'react';
+
+class MyComponent extends Component {
+  render() {
+    return (
+      <div>This is content.</div>
+    );
+  }
+}
+
+export default MyComponent;
+```
+
+Class components heeft lifecycle methods, namelijk:
+- `componentDidMount()`
+- `componentWillMount()`
+- `componentWillUnmount()`
+- `componentDidUpdate()`
+
 ### Functional Components
+Functional Components hebben een structuur zoals dit:
+```javascript
+import React from 'react';
+
+function MyComponent() {
+    return (
+      <div>This is content.</div>
+    );
+}
+
+export default MyComponent;
+```
+
+
+Deze bevatten meestal geen lifecycle methods zoals Class Components die heeft, maar ze bevatten wel andere:
+- `useEffect()`
+- `useState()`
 
 ## Hooks vs. Classes
 Hooks is een nieuwere, nettere en overzichtelijkere manier van het schrijven van classes en state. Binnen React heb je dus vrij de keuze te maken tussen 2 mogelijkheden: Hooks of Classes. Omdat ik al enige ervaring had met Classes, wilde ik nu Hooks leren. Hooks noem je ook wel _Functional Components_ en Classes noem je _Class Components_.
