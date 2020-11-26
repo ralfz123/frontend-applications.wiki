@@ -119,7 +119,7 @@ export default MyComponent;
 
 
 Deze bevatten meestal geen lifecycle methods zoals Class Components die heeft, maar ze bevatten wel andere:
-- `useState()` - Dit is de initial state. Hierin geef je de beginwaarde (`useState(5)`).
+- `useState()` - Dit is de initial state. Hierin geef je de beginwaarde (`useState(5)`). Dit is hetzelfde als `this.state` zoals in een class. Bij deze methode ziet de variabel declaratie er zo uit: `const [time, setTime] = useState(0)`. Hierbij is `time` de variabele die steeds wordt geüpdated door de `setTime` "functie".
 - `useEffect()` - Dit is een mooie manier van het effect na het updaten van de state (`useState()`). Of met andere woorden: je vertelt tegen React dat het component iets moet doen na de render.
 
 ## Hooks vs. Classes
