@@ -33,11 +33,12 @@ export default MyComponent;
 
 Class components heeft lifecycle methods, namelijk:
 - `componentDidMount()` - Dit moet je gebruiken wanneer de component klaar is voor gebruik. Dit is een goed punt om API calls te maken als je nog externe data nodig hebt.
-- `componentWillMount()`
-- `componentWillUnmount()` - Dit moet je gebruiken net voordat het component ge-unmount en verwijderd is. Je kan hier **niet** de state van het component aanpassen.
+
 - `componentDidUpdate()` -  Dit moet je gebruiken zo snel mogelijk wanneer het wordt geüpdated. Het meest voorkomende scenario is het updaten van de DOM als reactie op prop- of state-wijzigingen. 
 
-Voorbeeld:  
+- `componentWillUnmount()` - Dit moet je gebruiken net voordat het component ge-unmount en verwijderd is. Je kan hier **niet** de state van het component aanpassen.
+
+<!-- ###### Voorbeeld componentDidUpdate
 ```javascript
 componentDidUpdate(prevProps) {
  //Typical usage, don't forget to compare the props
@@ -45,7 +46,7 @@ componentDidUpdate(prevProps) {
    this.fetchData(this.props.userName);
  }
 }
-```
+``` -->
 
 ### Functional Components
 Functional Components hebben een structuur zoals dit:
