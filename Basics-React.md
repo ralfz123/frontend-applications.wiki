@@ -1,9 +1,7 @@
-Er bestaan heel veel verschillende onderwerpen binnen React. Ondanks dat ik wel al enige ervaring heb met React, wil ik toch een aantal onderwerpen uitleggen
+>Er bestaan heel veel verschillende onderwerpen binnen React. Ondanks dat ik wel al enige ervaring heb met React, wil ik toch een aantal onderwerpen uitleggen.
 
-## create-react-app
-Om React te installeren en de boilerplate van hun te gebruiken, gebruik dan de command `` om deze hele omgeving in 1 keer te installeren. React regelt heel deze omgeving voor je met alle benodigde mappen en bestanden om aan het werk te gaan. Dat ziet er dan zo uit:
-
-<img src="" width=500px/>
+## Create React App
+Om React te installeren en de boilerplate van hun te gebruiken, kan je de command `npx create-react-app my-app` gebruiken om deze hele omgeving in 1 keer te installeren. React regelt heel deze omgeving voor je met alle benodigde mappen en bestanden om aan het werk te gaan. Deze omgeving ziet er dan zo uit:
 
 ```
 my-app
@@ -25,7 +23,10 @@ my-app
     └── serviceWorker.js
     └── setupTests.js
 ```
+Dit is de beginopzet en het is natuurlijk de bedoeling dat je vanaf hier eigen mappen en bestanden gaat aanmaken.
+Create React App voorziet niks van backend of databases, maar het creëert een frontend boilerplate zodat je er zelf een database aan kunt hangen.
 
+Wanneer je project af is, kun je het command `npm run build` runnen. React zorgt er dan voor dat er een map `build` wordt aangemaakt en je applicatie is dan klaar om gedeployed te worden (denk aan [GitHub Pages](https://pages.github.com/), [Netlify](https://www.netlify.com/), [Glitch](https://glitch.com/~glitch-deploy) en [Vercel](https://vercel.com/)).
 
 ## JSX
 **J**ava**S**cript**X**ML.   
