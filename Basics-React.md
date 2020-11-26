@@ -61,9 +61,14 @@ function FilterButton() {
 
 
 ## Components
-Er zijn twee soorten components binnen React:
-- [Class Components](#Class-Components) - _gebruik je meestal bij Classes_
-- [Functional Components](#Functional-Components) - _gebruik je meestal bij Hooks_
+Components zijn UI-delen van een website (SPA) waaruit een website is opgebouwd. Je kan components hergebruiken en individueel behandelen (content, styling en interactie). 
+
+Een component pakt een optionele input en returnt een React element dat op het scherm gerenderd is. 
+
+Een React component kan 'stateful' of 'stateless'  zijn. 'Stateful' components zijn van het Class type en 'stateless' components zijn van het function type. Oftewel:
+
+- [Class Components (stateful)](#Class-Components) - _gebruik je meestal bij Classes_
+- [Functional Components (stateless)](#Functional-Components) - _gebruik je meestal bij Hooks_
 
 ### Class Components
 Class Components hebben een structuur zoals dit:
