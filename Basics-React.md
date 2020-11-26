@@ -119,8 +119,8 @@ export default MyComponent;
 
 
 Deze bevatten meestal geen lifecycle methods zoals Class Components die heeft, maar ze bevatten wel andere:
-- `useEffect()`
-- `useState()`
+- `useState()` - Dit is de initial state. Hierin geef je de beginwaarde (`useState(5)`).
+- `useEffect()` - Dit is een mooie manier van het effect na het updaten van de state (`useState()`). Of met andere woorden: je vertelt tegen React dat het component iets moet doen na de render.
 
 ## Hooks vs. Classes
 Hooks is een nieuwere, nettere en overzichtelijkere manier van het schrijven van classes en state. Binnen React heb je dus vrij de keuze te maken tussen 2 mogelijkheden: Hooks of Classes. Omdat ik al enige ervaring had met Classes, wilde ik nu Hooks leren. Hooks noem je ook wel _Functional Components_ en Classes noem je _Class Components_.
@@ -132,7 +132,7 @@ Hooks lost een aantal problemen op die Classes had, namelijk:
 
 - Optimization: Classes zijn logischerwijs niet optimaal voor compilers.
 
-Verschil Hooks vs Classes in een simpel voorbeeld uitgelegd.  
+Verschil Hooks vs Classes in een simpel voorbeeld uitgelegd:     
 
 ### Hooks  
 Hier zie je dat bij Functional Components de state wordt bijgehouden in een function. Daarin wordt een variabele aangemaakt op deze manier `const [count, setCount] = useState(0)`. Hierin is `count` de huidige state en `setCount` is de 'update-functie'. `useState(0)` is de begin (standaard) waarde van deze state, namelijk '0'.
@@ -240,8 +240,10 @@ return (
 
 
 
-***
+
 ## Bronnen:
 - React artikel over Hooks en Classes, [_Medium.com_](https://medium.com/better-programming/react-hooks-vs-classes-add2676a32f2)
 - React Docs, [_Reactjs.org_](https://reactjs.org/docs/getting-started.html)
-- Lifecycle methods, [programmingwithmosh.com](https://programmingwithmosh.com/javascript/react-lifecycle-methods/#:~:text=You%20can%20think%20of%20React,birth%2C%20growth%2C%20and%20death.)
+- Lifecycle methods, [_programmingwithmosh.com_](https://programmingwithmosh.com/javascript/react-lifecycle-methods/#:~:text=You%20can%20think%20of%20React,birth%2C%20growth%2C%20and%20death.)
+- useEffect uitleg video, [_Web Dev Simplified_](https://www.youtube.com/watch?v=0ZJgIjIuY7U)
+- useState uitleg video, [_Web Dev Simplified_](https://www.youtube.com/watch?v=O6P86uwfdR0)
