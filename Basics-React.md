@@ -1,7 +1,30 @@
 Er bestaan heel veel verschillende onderwerpen binnen React. Ondanks dat ik wel al enige ervaring heb met React, wil ik toch een aantal onderwerpen uitleggen
 
 ## create-react-app
-[...]
+Om React te installeren en de boilerplate van hun te gebruiken, gebruik dan de command `` om deze hele omgeving in 1 keer te installeren. React regelt heel deze omgeving voor je met alle benodigde mappen en bestanden om aan het werk te gaan. Dat ziet er dan zo uit:
+
+<img src="" width=500px/>
+```
+my-app
+├── README.md
+├── node_modules
+├── package.json
+├── .gitignore
+├── public
+│   ├── favicon.ico
+│   ├── index.html
+│   └── manifest.json
+└── src
+    ├── App.css
+    ├── App.js
+    ├── App.test.js
+    ├── index.css
+    ├── index.js
+    ├── logo.svg
+    └── serviceWorker.js
+    └── setupTests.js
+```
+
 
 ## JSX
 **J**ava**S**cript**X**ML.   
