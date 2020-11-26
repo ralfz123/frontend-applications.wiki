@@ -10,7 +10,7 @@ _[Bron afbeelding](https://medium.com/javascript-in-plain-english/the-basics-of-
 Het installeren van dependencies gaat bij devDependencies even iets anders dan bij normale dependencies. Je moet er dan namelijk `--save-dev` achterzetten, omdat je wil dat deze package in de **dev**Dependencies ge-**save**t wordt.
 
 ## ESlint
-Dit is een devdependencie (tool om het developen makkelijker te maken) om ervoor te zorgen dat je code overzichtelijk èn consistent blijft.
+Dit is een devdependencie (tool om het developen makkelijker te maken) om ervoor te zorgen dat je code overzichtelijk èn consistent blijft. Wat ik erg nice vind aan deze package, is dat je hem helemaal kan configureren naar hoe jij hem wilt hebben. Oftewel: wat bij jou als developer past.
 
 ###### Installeer command
 ```
