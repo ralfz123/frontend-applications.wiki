@@ -1,13 +1,22 @@
 Er bestaan heel veel verschillende onderwerpen binnen React. Ondanks dat ik wel al enige ervaring heb met React, wil ik toch een aantal onderwerpen uitleggen
 
+## create-react-app
+[...]
+
 ## JSX
 **J**ava**S**cript**X**ML.   
 JSX zal best wel even wennen zijn voor een beginner van React als je van een ander framework komt. Via JSX kan je HTML elementen schrijven in React. JSX maakt dit gemakkelijk mogelijk. Onder water wordt dit via de Virtual DOM van React gedaan.
 
+[...] Voorbeeld van jsx code & file
+
+
 ## Components
-Er zijn twee soorten components:
-- Class Components - _gebruik je meestal bij Classes_
-- Functional Components - _gebruik je meestal bij Hooks_
+Er zijn twee soorten components binnen React:
+- [Class Components](#Class-Components) - _gebruik je meestal bij Classes_
+- [Functional Components](#Functional-Components) - _gebruik je meestal bij Hooks_
+
+### Class Components
+### Functional Components
 
 ## Hooks vs. Classes
 Hooks is een nieuwere, nettere en overzichtelijkere manier van het schrijven van classes en state. Binnen React heb je dus vrij de keuze te maken tussen 2 mogelijkheden: Hooks of Classes. Omdat ik al enige ervaring had met Classes, wilde ik nu Hooks leren. Hooks noem je ook wel _Functional Components_ en Classes noem je _Class Components_.
@@ -130,3 +139,4 @@ return (
 ***
 ## Bronnen:
 - React artikel over Hooks en Classes, [_Medium.com_](https://medium.com/better-programming/react-hooks-vs-classes-add2676a32f2)
+- React Docs, [_Reactjs.org_](https://reactjs.org/docs/getting-started.html)
