@@ -7,6 +7,10 @@
 
 ### React 🔥 
 - [Code conventies](https://github.com/ralfz123/frontend-applications/wiki/Code-Conventies)
+ - [Packages](https://github.com/ralfz123/frontend-applications/wiki/Packages)
+ - [Components](https://github.com/ralfz123/frontend-applications/wiki/Components)
+ - [State](https://github.com/ralfz123/frontend-applications/wiki/State)
+ - [Eindproduct](https://github.com/ralfz123/frontend-applications/wiki/Eindproduct)
 - [Basics](https://github.com/ralfz123/frontend-applications/wiki/Basics-React)
 
 ### D3 📈 
