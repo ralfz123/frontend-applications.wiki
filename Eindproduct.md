@@ -26,3 +26,17 @@ Hier bespreek ik 2 interessante inzichten die voor mij erg opvielen en waar zeke
 
 ### Toekomstbeeld
 Ik vond het erg belangrijk om het toekomstbeeld van deze situatie erbij te schetsen, omdat elektrisch rijden alleen maar meer wordt. Het is erg helder wat nu het scenario is, maar ik heb een speculatie gedaan op hoe de verandering zou gaan zijn voor over 10 jaar.
+
+### Impressies van het eindproduct
+Deze impressies zijns screenshots van het eindproduct, verdeeld over 4 afbeeldingen.
+#### Afbeelding 1
+<img src="./img/endproduct-1.png" width=1000px />
+
+#### Afbeelding 2
+<img src="./img/endproduct-2.png" width=1000px />
+
+#### Afbeelding 3
+<img src="./img/endproduct-3.png" width=1000px />
+
+#### Afbeelding 4
+<img src="./img/endproduct-4.png" width=1000px />
