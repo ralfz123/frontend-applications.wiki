@@ -1,10 +1,10 @@
 ## Moeilijkheden
 
-### Hooks
-blablabla
+<!-- ### Hooks
+
 
 ### Lifecycle methods bij Hooks
-blablabla
+-->
 
 ### `<g>`
 Ik maakte 2 groups (`<g>`) aan in mijn datavisualisatie waardoor de mapdots achter de map belandden. Wanneer ik ging inzoomen in de map, zoomde de map wel in maar niet de mapdots. Nader in discussie te zijn geweest met de jongens van mijn Support Group, kwam ik erachter dat ik dus 2 `<g>`'s had gemaakt waarin in de ene de mapdots zaten en in de ander de map projectie.
