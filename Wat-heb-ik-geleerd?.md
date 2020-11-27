@@ -8,6 +8,7 @@ Ik wist er niks van, maar na enig onderzoek en experimenteren weet ik nu eindeli
 ### Ook zijn er nog meer dingen die ik geleerd heb, zoals:
 - De applicatie logisch opdelen in componenten
 - Re-usable code schrijven voor componenten
+- Juiste packages installeren die bij de applicatie horen
 - API data fetchen
 - Lifecycle methods theoretisch èn praktisch leren
 - Het toevoegen, verwijderen en updaten van attributen en elementen met D3
