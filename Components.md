@@ -1,4 +1,5 @@
-## Components
+>Components zijn UI-delen van een website (SPA) waaruit een website is opgebouwd. Je kan components hergebruiken en individueel behandelen (content, styling en interactie). _Voor meer informatie over Components, lees [hier](https://github.com/ralfz123/frontend-applications/wiki/Basics-React#components)_
+
 ### Introductie component
 Op het moment dat ik een introductie wil laten zien op de website, maak ik dit aan in een losse component bestand. Ik doe dit, omdat ik de introductie maar een keer laat zien op de website. Daarom zie ik geen reden om dit dynamisch te maken. Echter is de manier hoe ik het nu doe alleen maar super clean.
 
