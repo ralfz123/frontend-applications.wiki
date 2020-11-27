@@ -5,7 +5,7 @@ Ondanks dat ik problemen had met Hooks, heb ik wel geleerd ermee te werken. Ik w
 ### Lifecycle methods bij Classes en Hooks
 Ik wist er niks van, maar na enig onderzoek en experimenteren weet ik nu eindelijk onderscheid te maken tussen deze methodes. Ook snap ik wat deze methodes doen. Op die manier kan ik beter naar een applicatie kijken en waarvoor de lifecycle methods nodig zijn.
 
-Ook zijn er nog meer dingen die ik geleerd heb, zoals:
+### Ook zijn er nog meer dingen die ik geleerd heb, zoals:
 - De applicatie logisch opdelen in componenten
 - Re-usable code schrijven voor componenten
 - API data fetchen
