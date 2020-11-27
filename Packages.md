@@ -1,4 +1,3 @@
-# Packages
 Packages, of libraries, zijn tools om je app en/of development proces beter te laten verlopen. Op het moment dat je deze packages installeert (via [NPM](https://www.npmjs.com/)), komen ze in de `package.json` van je project te staan. Ze komen dan in de lijst van `dependencies` of `devDependencies` te staan. `dependencies` is de lijst van de packages die voor de **applicatie** zijn en de `devDependencies` zijn de packages die voor het **development proces** zijn. Hieronder een voorbeeld van hoe zo'n package.json eruit ziet met zijn packages.
 
 ###### Voorbeeld package.json met (dev)dependencies
