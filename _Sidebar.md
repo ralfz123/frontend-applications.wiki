@@ -14,7 +14,7 @@
 - [Basics React](https://github.com/ralfz123/frontend-applications/wiki/Basics-React)
 
 ### D3 📈 
-- [Integratie D3](https://github.com/ralfz123/frontend-applications/wiki/D3-Integratie-in-framework)
+- [Integratie D3](https://github.com/ralfz123/frontend-applications/wiki/D3-Integratie)
 
 ### Proces  👨‍💻 
 - [Moeilijkheden](https://github.com/ralfz123/frontend-applications/wiki/Moeilijkheden)
