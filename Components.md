@@ -1,3 +1,5 @@
+# Components
+
 >Components zijn UI-delen van een website (SPA) waaruit een website is opgebouwd. Je kan components hergebruiken en individueel behandelen (content, styling en interactie). _Voor meer informatie over Components, lees [hier](https://github.com/ralfz123/frontend-applications/wiki/Basics-React#components)_
 
 ### Introductie component
